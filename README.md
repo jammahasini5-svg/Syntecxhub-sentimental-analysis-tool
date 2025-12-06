@@ -1,0 +1,1 @@
+# Syntecxhub-sentimental-analysis-tool
